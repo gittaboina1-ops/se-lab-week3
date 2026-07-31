@@ -1,1 +1,2 @@
 Hello from collaborator 1
+New feature added
